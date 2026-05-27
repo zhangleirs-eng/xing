@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 账单底图数据自定义修改器",
+  "description": "直接以第一张图作为底图，在此基础上通过绝对定位覆盖红框部分的数值，点击任意数值即可进行自定义修改和实时预览。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
